@@ -6,7 +6,7 @@ locals {
 
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
-  version = "~> 4"
+  version = "~> 6"
 
   name                  = var.vpc_name
   cidr                  = var.vpc_cidr
